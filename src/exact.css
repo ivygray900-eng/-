@@ -1,0 +1,12 @@
+﻿@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600&display=swap');
+:root{--page-pad:4.8vw}html{background:#111}body{font-family:'Satoshi','Inter',Arial,sans-serif;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}header{mix-blend-mode:normal!important;color:#fff!important;height:88px;padding-left:var(--page-pad);padding-right:var(--page-pad)}header .logo{color:#fff!important;font-weight:600;letter-spacing:-1.8px}header nav a,header .start{color:#fff!important;font-weight:400}.hero{height:100svh}.hero h1{font-weight:500;letter-spacing:-.075em;bottom:-3.2%}.hero-tag,.services{font-weight:500}.hero-preview{width:19.6%;height:24.3%;right:4.8%;bottom:1.5%}
+.curtain-stage{height:255vh}.curtain-panel{width:26.5vw;height:43vh}.curtain-pin>h2{max-width:900px;font-size:clamp(6px,.55vw,8px);font-weight:500;line-height:1.45;letter-spacing:-.035em}.curtain-left{left:4.8vw}.curtain-right{right:4.8vw}.about-grid{padding-top:4vh}.about-grid p{max-width:350px}.stats b{letter-spacing:-.055em}
+.dark>h2{font-size:48px;font-weight:500}.cards article{top:6.5vh;min-height:82vh;height:82vh;margin-bottom:15vh;border-radius:0}.card-img{height:82vh}.cards h3{font-weight:500;letter-spacing:-.035em}.cards p{font-weight:400}.quote p{font-weight:500}.projects>h2,.awards>h2,.insights>h2{font-weight:500}.project-grid h3{font-weight:500}.award{min-height:112px}.award h3{font-weight:500}
+.hero-image,.curtain-panel img,.card-img img,.project-grid img,.blog-grid img{backface-visibility:hidden;transform-style:preserve-3d;image-rendering:auto}.curtain-panel,.about-float,.cards article,.project-grid a{contain:layout paint style}
+@media(max-width:800px){:root{--page-pad:20px}header{height:68px}.hero h1{bottom:1.5%;font-size:23.5vw}.hero-tag{bottom:30%}.services{right:20px;top:24%;line-height:1.25}.hero-preview{width:32%;height:16%;right:20px;bottom:12.5%}.curtain-stage{height:220vh}.curtain-panel{width:58vw;height:36vh}.curtain-pin>h2{font-size:8px;line-height:1.5;padding:0 20px}.dark>h2{font-size:44px}.cards article,.card-img{height:72vh;min-height:72vh}.cards article{top:8vh;margin-bottom:11vh}.project-grid a>div,.project-grid .wide>div{height:68vh}.loader img{width:72vw;height:68vh}}
+
+
+
+
+
+
